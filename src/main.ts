@@ -221,77 +221,77 @@ class StateSwitch extends LitElement {
       #root.transition {
         overflow: hidden;
       }
-      #root * {
+      #root > * {
         grid-column: 1;
         grid-row: 2;
         overflow: hidden;
         min-width: 0;
       }
-      #root *.visible,
-      #root *.out {
+      #root > .visible,
+      #root > .out {
         grid-row: 1;
         overflow: visible;
       }
 
-      #root.slide-down *,
-      #root.slide-up *,
-      #root.slide-left *,
-      #root.slide-right * {
+      #root.slide-down > *,
+      #root.slide-up > *,
+      #root.slide-left > *,
+      #root.slide-right > * {
         transition-property: transform;
         transition-timing-function: linear;
         transition-duration: inherit;
         transform: translate(0, -110%);
       }
-      #root.slide-up * {
+      #root.slide-up > * {
         transform: translate(0, 110%);
       }
-      #root.slide-left * {
+      #root.slide-left > * {
         transform: translate(110%, 0);
       }
-      #root.slide-right * {
+      #root.slide-right > * {
         transform: translate(-110%, 0);
       }
-      #root.slide-down .visible,
-      #root.slide-up .visible,
-      #root.slide-left .visible,
-      #root.slide-right .visible {
+      #root.slide-down > .visible,
+      #root.slide-up > .visible,
+      #root.slide-left > .visible,
+      #root.slide-right > .visible {
         transform: translate(0%);
       }
-      #root.slide-down .out {
+      #root.slide-down > .out {
         transform: translate(0, 110%);
       }
-      #root.slide-up .out {
+      #root.slide-up > .out {
         transform: translate(0, -110%);
       }
-      #root.slide-left .out {
+      #root.slide-left > .out {
         transform: translate(-110%);
       }
-      #root.slide-right .out {
+      #root.slide-right > .out {
         transform: translate(110%);
       }
 
-      #root.swap-down *,
-      #root.swap-up *,
-      #root.swap-left *,
-      #root.swap-right * {
+      #root.swap-down > *,
+      #root.swap-up > *,
+      #root.swap-left > *,
+      #root.swap-right > * {
         transition-property: transform;
         transition-timing-function: linear;
         transition-duration: inherit;
         transform: translate(0, 110%);
       }
-      #root.swap-up * {
+      #root.swap-up > * {
         transform: translate(0, -110%);
       }
-      #root.swap-left * {
+      #root.swap-left > * {
         transform: translate(-110%, 0);
       }
-      #root.swap-right * {
+      #root.swap-right > * {
         transform: translate(110%, 0);
       }
-      #root.swap-down .visible,
-      #root.swap-up .visible,
-      #root.swap-left .visible,
-      #root.swap-right .visible {
+      #root.swap-down > .visible,
+      #root.swap-up > .visible,
+      #root.swap-left > .visible,
+      #root.swap-right > .visible {
         transition-delay: inherit;
         transform: translate(0%);
       }
@@ -302,9 +302,9 @@ class StateSwitch extends LitElement {
         position: relative;
         perspective: 1000px;
       }
-      #root.flip *,
-      #root.flip-x *,
-      #root.flip-y * {
+      #root.flip > *,
+      #root.flip-x > *,
+      #root.flip-y > * {
         transform: rotate3d(0, 1, 0, -180deg);
         transition-property: transform;
         transition-timing-function: linear;
@@ -313,22 +313,22 @@ class StateSwitch extends LitElement {
         backface-visibility: hidden;
         z-index: 100;
       }
-      #root.flip-y * {
+      #root.flip-y > * {
         transform: rotate3d(1, 0, 0, -180deg);
       }
-      #root.flip .visible,
-      #root.flip-x .visible,
-      #root.flip-y .visible {
+      #root.flip > .visible,
+      #root.flip-x > .visible,
+      #root.flip-y > .visible {
         backface-visibility: hidden;
         transform: rotate3d(0, 0, 0, 0deg);
       }
-      #root.flip .out,
-      #root.flip-x .out,
-      #root.flip-y .out {
+      #root.flip > .out,
+      #root.flip-x > .out,
+      #root.flip-y > .out {
         pointer-events: none;
         transform: rotate3d(0, 1, 0, 180deg);
       }
-      #root.flip-y .out {
+      #root.flip-y > .out {
         transform: rotate3d(1, 0, 0, 180deg);
       }
     `;
